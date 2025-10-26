@@ -5,3 +5,4 @@ pnpm-lock.yaml
 data
 load-test/user-files/
 inc_compile.zip
+gatling-charts-highcharts-bundle-3.10.3/target/*.zip
